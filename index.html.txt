@@ -1,0 +1,46 @@
+<DOCTYPE! html>
+  <html>
+    <script href="script.js">
+      <link rel="stylesheet" href="style.css">
+  <header>
+  <a class="imagem "href="https://ibb.co/wFqtmS62">
+    <img src="https://i.ibb.co/MxHd0cNJ/Rocket-League-Logo-PNG-File.png" 
+         alt="Rocket League Logo" class="logo-header">
+  </a>
+  <div id="sobreButton">Sobre</div>
+</header>
+
+<section class="hero">
+  <a href="https://imgbb.com/"><img src="https://i.ibb.co/TBThnYk9/image.png" alt="image" border="0" class="imgcentro"/></a>
+  <h1>Rocket League</h1>
+  <p>Descubra o jogo que mistura carros e futebol com ação explosiva e competitiva.</p>
+  <button id="startButton">Começar Agora</button>
+</section>
+
+<section class="circles-section">
+  <div class="circle-card" id="rankingCircle">
+    <div class="circle">
+<img src="https://i.ibb.co/LDmCnJ3s/image.png" alt="image" border="0" class="circle-img"/>
+    </div>
+    <h3>Ranking 1v1</h3>
+    <p>Veja o top global dos melhores jogadores.</p>
+  </div>
+
+  <div class="circle-card" id="mecanicasCircle">
+    <div class="circle">
+      <img src="https://i.ibb.co/vxsGbX3n/image.png" alt="image" border="0" class="circle-img"/>
+    </div>
+    <h3>Mecânicas</h3>
+    <p>Aprenda as jogadas e movimentos mais avançados.</p>
+  </div>
+
+  <div class="circle-card" id="tutoriaisCircle">
+    <div class="circle">
+ <img src="https://i.ibb.co/XfTqp9Dr/image.png" alt="image" border="0" class="circle-img">
+    </div>
+    <h3>Como Instalar</h3>
+    <p>Guia rápido para começar no Rocket League.</p>
+  </div>
+</section>
+            <script src="script.js"></script>
+    </html>
